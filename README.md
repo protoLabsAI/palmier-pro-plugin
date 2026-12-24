@@ -60,6 +60,10 @@ The skill's default is to **bypass it**: generate with your own models and
 `palmier("import_media", …)` the result. Transcription and visual search run on-device
 and are unaffected.
 
+**This can spend money.** If you are signed in and subscribed in Palmier Pro, nothing
+in the plugin stops the agent from calling paid generation: `palmier()` forwards any
+tool name. "Bypass it" is only guidance in the skill.
+
 ## Develop
 
 ```bash
